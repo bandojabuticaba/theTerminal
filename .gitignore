@@ -17,3 +17,6 @@ publish/
 
 # Environment variables
 .env
+
+# imgui debug
+imgui.ini
