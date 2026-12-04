@@ -400,12 +400,13 @@ public class Core : Game
 
         if (UseVirtualResolution)
         {
-            // Scale the finished frame onto the real back buffer. Linear filtering,
-            // because the scale is rarely a whole number and point sampling would
-            // make some pixel rows and columns visibly thicker than others.
+            // Scale the finished frame onto the real back buffer. EXPERIMENT: point
+            // filtering for crisp pixels. The scale is rarely a whole number, so some
+            // pixel rows and columns come out thicker than others (LinearClamp was
+            // the soft but even alternative).
             GraphicsDevice.SetRenderTarget(null);
             GraphicsDevice.Clear(Color.Black);
-            SpriteBatch.Begin(samplerState: SamplerState.LinearClamp);
+            SpriteBatch.Begin(samplerState: SamplerState.PointClamp);
             SpriteBatch.Draw(VirtualTarget, VirtualDestination, Color.White);
             SpriteBatch.End();
         }
