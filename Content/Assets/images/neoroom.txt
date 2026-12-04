@@ -5,7 +5,7 @@
 # https://www.codeandweb.com/texturepacker/monogame
 #
 # Sprite sheet: neoroom.png (3924 x 2048)
-# $TexturePacker:SmartUpdate:80be0c8605586598a61fd71b5c2df579:ac06dcd508f4c9d0d5c174a6af7eea6b:a36b0394793b37ca4cdce816667fed48$
+# $TexturePacker:SmartUpdate:38b1186f5f52b94d524432f0b5f84796:ccb5d8b7c59599871a64d884bf5c90df:a36b0394793b37ca4cdce816667fed48$
 #
 
 background/turn-1;0;1;1;720;405;720;405;0.5;0.5

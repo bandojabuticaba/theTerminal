@@ -340,6 +340,9 @@ public class Core : Game
 
         if (ToggleFullScreenOnF && Input.Keyboard.WasKeyJustPressed(Keys.F))
         {
+            // Borderless fullscreen (no display mode change): the mode switch
+            // only resizes the window under DesktopVK on macOS.
+            Graphics.HardwareModeSwitch = false;
             Graphics.ToggleFullScreen();
         }
 
